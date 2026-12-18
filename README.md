@@ -1,4 +1,4 @@
-[![ASCII project reel featuring Genome Classifier, Spot the Bot and MLCore. Open the MP4.](assets/reel.gif)](https://raw.githubusercontent.com/m1cch/m1cch/main/assets/reel.mp4)
+[![A green sphere dissolves into streams of light, folding surfaces and a network of orbiting points.](assets/motion.gif)](https://raw.githubusercontent.com/m1cch/m1cch/main/assets/motion.mp4)
 
 ## stack
 
