@@ -1,4 +1,4 @@
-![A rotating ASCII accretion disk around a black hole](assets/orbit.gif)
+[![ASCII project reel featuring Genome Classifier, Spot the Bot and MLCore. Open the MP4.](assets/reel.gif)](https://raw.githubusercontent.com/m1cch/m1cch/main/assets/reel.mp4)
 
 ## stack
 
