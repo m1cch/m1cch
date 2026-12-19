@@ -1,4 +1,4 @@
-[![A green sphere dissolves into streams of light, folding surfaces and a network of orbiting points.](assets/motion.gif)](https://raw.githubusercontent.com/m1cch/m1cch/main/assets/motion.mp4)
+[![ASCII film montage. Download the full MP4 with sound.](assets/cinema.gif)](https://github.com/m1cch/m1cch/releases/download/ascii-film/ASCII-cut-006.mp4)
 
 ## stack
 
